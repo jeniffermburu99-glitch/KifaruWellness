@@ -1,0 +1,214 @@
+<resources>
+    <string name="app_name">KifaruWellness</string>
+    <string name="healthy_recipes">
+Healthy Recipes  \n
+
+1. Fruit Salad \n
+A mix of fresh fruits like bananas, apples, and oranges. A mix of fresh fruits like bananas, apples, and oranges. A mix of fresh fruits like bananas, apples, and oranges. A mix of fresh fruits like bananas, apples, and oranges. \n\n\n
+
+2. Grilled Chicken \n
+Low-fat grilled chicken served with vegetables. \n\n\n
+
+3. Vegetable Stir Fry  \n
+Carrots, broccoli, and peppers cooked lightly.  \n\n\n
+
+4. Oatmeal Breakfast  \n
+Oats with milk and fruits.  \n\n\n
+
+5. Avocado Toast \n
+Whole grain bread topped with avocado.  \n\n\n
+
+6. Boiled Eggs  \n
+Rich in protein and easy to prepare. \n\n\n
+
+7. Smoothie Bowl \n
+Blended fruits with yogurt and nuts.  \n\n\n
+
+8. Brown Rice and Beans  \n
+Healthy and full of fiber.  \n\n\n
+
+9. Baked Fish  \n
+Fish baked with lemon and spices.  \n\n\n
+
+10. Greek Yogurt with Honey  \n
+Good for digestion and very nutritious. \n\n\n
+</string>
+
+    <string name="nutrition">
+Nutrition Advice \n\n
+
+1. Fruit Salad \n
+A mix of fresh fruits like bananas, apples, and oranges. Great for vitamins, minerals, and fiber.\n\n\n
+
+2. Grilled Chicken \n
+Low-fat grilled chicken served with vegetables. Excellent source of lean protein.\n\n\n
+
+3. Vegetable Stir Fry \n
+Carrots, broccoli, and peppers cooked lightly. Packed with antioxidants and fiber.\n\n\n
+
+4. Oatmeal Breakfast \n
+Oats with milk and fruits. Supports heart health and keeps you full.\n\n\n
+
+5. Avocado Toast \n
+Whole grain bread topped with avocado. Rich in healthy fats and fiber.\n\n\n
+
+6. Boiled Eggs \n
+Rich in protein and easy to prepare. Helps muscle growth and brain function.\n\n\n
+
+7. Smoothie Bowl \n
+Blended fruits with yogurt and nuts. Provides protein, vitamins, and probiotics.\n\n\n
+
+8. Brown Rice and Beans \n
+Healthy and full of fiber. Great combination of complex carbs and protein.\n\n\n
+
+9. Baked Fish \n
+Fish baked with lemon and  spices. Excellent omega-3 fatty acids source.\n\n\n
+
+10. Greek Yogurt with Honey \n
+Good for digestion and very nutritious. Rich in protein and probiotics.\n\n\n
+
+11. Almonds \n
+A handful of almonds daily. Supports heart health and keeps you energized.\n\n\n
+
+12. Spinach Salad \n
+Spinach, cherry tomatoes, cucumbers, and olive oil. High in iron and vitamins.\n\n\n
+
+13. Quinoa Bowl \n
+Quinoa with vegetables and chickpeas. Complete protein with fiber.\n\n\n
+
+14. Cottage Cheese \n
+Low-fat cottage cheese with fruits. High protein and calcium.\n\n\n
+
+15. Lentil Soup \n
+Warm lentil soup with spices. Excellent source of plant protein and fiber.\n\n\n
+
+16. Berries Mix \n
+Blueberries, raspberries, and strawberries. Rich in antioxidants and vitamins.\n\n\n
+
+17. Sweet Potato \n
+Baked sweet potato. High in fiber and vitamin A.\n\n\n
+
+18. Chia Pudding \n
+Chia seeds soaked in milk or yogurt. Rich in omega-3s and fiber.\n\n\n
+
+19. Turkey Wrap \nh
+Whole wheat wrap with turkey and veggies. Lean protein and complex carbs.\n\n\n
+
+20. Green Tea\n
+Unsweetened green tea. Boosts metabolism and rich in antioxidants.\n\n\n
+</string>
+
+    <string name="meditation">
+        Meditation Activity \n\n
+        1. When you meditate you relax your mind. \n
+        You can meditate by exercising patience with yourself and being in an unobtrusive environment.\n\n
+
+        2.Meditation is key in building your spirituality. \n
+        When you meditate regularly, you are able to ponder on your beliefs and faith. It enables you dive deeper into a world without distractions hence strengthening your connection with your God.\n\n
+
+        3.It enables one to be in tune with oneself and their emotions. \n
+        Meditation allows you to reflect on your words, your actions and who you are as an individual. This enables you to bloom into a better and peaceful version of yourself. \n\n
+
+        4.You are able to develop self defense mechanisms.\n
+        It is proven that one is able to dive into a deeper world and learn skills to defend themselves. People have equipped themselves with martial arts skills through meditation. Not only do you protect yourself physically but also emotionally.\n\n
+
+        5.Health Benefits. \n
+        Meditation enables one to manage their pulse rate. It reduces stress and builds resilience.\n\n
+
+        6.Optimistic energy \n
+        Allows you to be calm at most times hence building a habit of optimism and positivity.
+
+    </string>
+
+    <string name="hydration">
+        Welcome to Hydration Activity. \n\n
+        1. Hydration is essential for a healthy skin.\n
+        Water helps improve and build the skin barrier. This helps reduce breakouts thus a healthy and glowy skin. \n\n
+
+        2.Proper hydration improves gut health.\n
+        Water is vital in ensuring your gut is clean and healthy. This is because water helps in excretion and in digestion of food. \n\n
+
+        3.Clean and healthy blood.\n
+        Seventy percent of the human body is made up of water. This shows how crucial it is to hydrate as dehydration may lead to severe problems.\n\n
+
+        4.Water helps prevent disease causing micro-organisms.\n
+        Water helps flush out dangerous micro-organisms.\n\n
+
+        5.Hydration is a habit everyone should incorporate in their daily routine. \n
+        To prevent dehydration one should make it their daily goal to drink more than 9 glasses of water.\n\n
+
+        6.Challenge others to reach their hydration goal. \n
+        Hydrate with your friends and family and keep the streak on. \n\n
+    </string>
+
+    <string name="exercise">
+        Welcome to the exercise activity.  \n\n
+        1.Exercise helps build discipline. \n\n
+        When one exercises, they do not just improve their health. Their discipline translates to other areas in life. This enables them to grow in several aspects. \n\n
+
+        2.Exercising enables one to gain confidence. \n
+        When one exercises they are able to feel comfortable in their own discipline and therefore building their self-esteem. \n\n
+
+        3.Exercise gives one a dopamine rush \n
+        The dopamine and adrenaline rush which one obtains from a good workout is an undescribed feeling. A surge of happiness.
+
+        4.Exercise helps give a good start to the day. \n
+        99 percent of the people who workout have claimed that their day feels off when they fail to go to the gym. \n\n
+
+        5.Exercising helps build networks.  \n
+        Incredible relationships have grown from people pushing each other to their maximum potential.  \n\n
+
+    </string>
+
+    <string name="motivation">
+    Welcome to Motivation Activity \n\n
+
+        1.Think about your past self, would they be proud of where you are today or would they be disappointed. \n
+        Let this statement ring in your mind every time you want to give up.
+
+        2.If you constantly rely on motivation to keep you going. Then you do not want what you are chasing bad enough.  \n\n
+
+        3.You need to block out the external noise. \n
+        It is very crucial you do this.  \n\n
+
+    </string>
+
+    <string name="goals">
+        Welcome to Goals Activity  \n\n
+        1.Drink 2.5L of water  \n
+        THis helps prevent dehydration. \n\n
+
+        2.Minimum of 10000 steps  \n
+        This helps tone the body \n\n
+
+        3.Workout 4 times a week  \n
+        To maintain the dream physique \n\n
+
+        4.Read 3 books each month \n
+        You need to improve your grammar and how you express yourself \n\n
+
+        5.Invest in yourself  \n
+        Invest in Pilates, a spin class, a grammar trainer. You need to understand that You are your greatest investment.  \n\n
+
+        6. DREAM BIG  \n
+        "I HAVE A PURPOSE. A MISSION AND THAT PURPOSE IS GREATER THAN ALL OF US." Marty Mauser. HE DARED TO DREAM BIG, FOR ALL OF US.  \n\n
+
+    </string>
+
+    <string name="progress">
+        Welcome to Progress Activity
+        We are here to show you how far you have gone.  \n\n
+
+        1.Thank you for persevering and coming this far, it is no easy feat.\n\n
+
+        2.You have proved yourself to be disciplined and we are extremely proud of you.\n\n
+
+        3.Aim to carry on with the same spirit and continue growing as a person.\n\n
+
+        4. You have lost a total of _ kgs.\n\n
+
+
+
+    </string>
+
+</resources>
